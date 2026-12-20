@@ -74,6 +74,6 @@ mkdir -p "$src_dir/bin"
     -o ./bin/fleet ./cmd/fleet )
 
 log "installing to $INSTALL_DIR/fleet"
-$SUDO install -m 0755 "$src_dir/bin/repos" "$INSTALL_DIR/fleet"
+$SUDO install -m 0755 "$src_dir/bin/fleet" "$INSTALL_DIR/fleet"
 
 log "done."
